@@ -1,0 +1,68 @@
+{
+  "name": "agh-claude-preset",
+  "version": "1.0.4",
+  "description": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile.",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "claude-code",
+    "preset",
+    "system-prompt",
+    "compaction"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/killher1/agh-claude-preset#readme",
+  "bugs": {
+    "url": "https://github.com/killher1/agh-claude-preset/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/killher1/agh-claude-preset.git"
+  },
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "prompt.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "claudeCodePreset",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-claude-preset",
+        "inject": [
+          "tools",
+          "hooks",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Claude Code presets",
+          "summary": "Adds a Claude Code behavioral persona section, glob/grep search discipline, plan structure and 9-section compaction prompt, with per-profile toggling.",
+          "description": "Ports the Claude Code behavioral system prompt, search-tool discipline, plan structure and 9-section context-compaction instructions onto AGH's context hook, tools and skills. The preset is enabled per profile through its own config file and can be switched off without uninstalling.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Claude Code 预设",
+              "summary": "注入 Claude Code 的行为提示词、glob/grep 搜索规范、计划结构与 9 段式上下文压缩提示，可按 profile 开关。",
+              "description": "将 Claude Code 的行为系统提示词、搜索规范、计划结构与 9 段式压缩指令移植到 AGH 的 context 钩子、工具与技能面；可通过配置文件按 profile 启用或关闭。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}

@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "agh-claude-preset",
+  "version": "1.0.4",
   "canonicalId": "npm:dsh-claude-preset@1.0.4",
+  "originRepo": "killher1/dsh-claude-preset",
   "sourceDigest": "sha256:737e79df1dc476471629e53324b53b1d9aa4af04e31cdba98d15730156deda1e",
-  "candidateDigest": "sha256:3030f3da1dfb7762ef1e71eb2588faa5957e5ed9af9e555fe5786178fdeda500"
+  "candidateDigest": "sha256:3030f3da1dfb7762ef1e71eb2588faa5957e5ed9af9e555fe5786178fdeda500",
+  "updatedAt": "2026-12-23T10:33:58.575Z"
 }
